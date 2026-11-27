@@ -9,10 +9,18 @@ on:
         default: "phosh"
         type: choice
         options:
-          - plasma-desktop
+          - cosmic
           - phosh
+          - gnome
+          - gnome-mobile
+          - phosh
+          - lomiri
+          - plasma-desktop
+          - plasma-bigscreen
           - plasma-mobile
+          - retroarch
           - sxmo-de-sway
+          - catacomb
           - none
       extra_space_mb:
         description: "Extra rootfs free space in MB"
