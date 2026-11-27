@@ -21,6 +21,8 @@ on:
           - retroarch
           - sxmo-de-sway
           - catacomb
+          - buffyboard
+          - fbkeyboard
           - none
       extra_space_mb:
         description: "Extra rootfs free space in MB"
