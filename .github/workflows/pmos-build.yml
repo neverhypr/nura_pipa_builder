@@ -11,9 +11,8 @@ on:
         options:
           - phosh
           - lomiri
-          - plasma-desktop
-          - plasma-bigscreen
-          - plasma-mobile
+          - gnome
+          - gnome-mobile
           - retroarch
           - sxmo-de-sway
           - catacomb
