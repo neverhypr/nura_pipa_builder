@@ -9,9 +9,6 @@ on:
         default: "phosh"
         type: choice
         options:
-          - cosmic
-          - gnome
-          - gnome-mobile
           - phosh
           - lomiri
           - plasma-desktop
