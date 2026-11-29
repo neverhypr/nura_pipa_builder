@@ -138,18 +138,14 @@ jobs:
           cat ~/.config/pmbootstrap_v3.cfg
 
       - name: Initialize pmbootstrap
-        env:
-          PMB_FDE_PASSWORD: "147147"
         run: yes "" | pmbootstrap --config ~/.config/pmbootstrap_v3.cfg init
 
       - name: Pull latest pmaports
         run: pmbootstrap --config ~/.config/pmbootstrap_v3.cfg --details-to-stdout -y pull
 
       - name: Build images
-        env:
-          PMB_FDE_PASSWORD: "147147"
         run: |
-          pmbootstrap --config ~/.config/pmbootstrap_v3.cfg --details-to-stdout -y install --fde --password 147147 2>&1 | tee build.log
+          pmbootstrap --config ~/.config/pmbootstrap_v3.cfg --details-to-stdout -y install --password 676767 2>&1 | tee build.log
           echo "=== Build Summary ==="
           tail -50 build.log
         timeout-minutes: 300
@@ -201,7 +197,7 @@ jobs:
             | Built    | ${{ env.RELEASE_TAG }} |
             | Branch   | pmaports edge |
 
-            Default login: username `user`, password `147147`
+            Default login: username `user`, password `676767`
             Warning: flashing will wipe userdata. Back up your Android data first.
           files: |
             /tmp/pmos-xiaomi-pipa.7z*
